@@ -128,8 +128,8 @@ if st.button("🚀 Résoudre le programme", type="primary"):
             )
 
         # Création des variables
-       x1 = pulp.LpVariable("x1", 0, None, pulp.LpContinuous)
-       x2 = pulp.LpVariable("x2", 0, None, pulp.LpContinuous)
+        x1 = pulp.LpVariable("x1", 0, None, pulp.LpContinuous)
+        x2 = pulp.LpVariable("x2", 0, None, pulp.LpContinuous)
 
         # Fonction objectif
         prob += c1 * x1 + c2 * x2, "Fonction_objectif"
